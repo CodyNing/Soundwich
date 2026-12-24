@@ -6,6 +6,8 @@
 
 ### Video Generation with Layered and Controllable Audio
 
+**ICLR 2027**
+
 <a href="https://arxiv.org/abs/2610.00691"><img src="https://img.shields.io/badge/arXiv-2610.00691-b31b1b?logo=arxiv&logoColor=white" alt="arXiv"></a>
 <a href="https://soundwich.avdemo.workers.dev/"><img src="https://img.shields.io/badge/Project-Page-edc27c?logo=googlechrome&logoColor=white" alt="Project page"></a>
 <a href="https://pub-238c8a4431a4476c8eb0f5bd97a3846e.r2.dev/media/demo/20260926/video.mp4"><img src="https://img.shields.io/badge/Demo-Video-191b19?logo=youtube&logoColor=white" alt="Demo video"></a>
