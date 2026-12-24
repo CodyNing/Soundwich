@@ -10,7 +10,7 @@
 
 <a href="https://arxiv.org/abs/2610.00691"><img src="https://img.shields.io/badge/arXiv-2610.00691-b31b1b?logo=arxiv&logoColor=white" alt="arXiv"></a>
 <a href="https://soundwich.avdemo.workers.dev/"><img src="https://img.shields.io/badge/Project-Page-edc27c?logo=googlechrome&logoColor=white" alt="Project page"></a>
-<a href="https://pub-238c8a4431a4476c8eb0f5bd97a3846e.r2.dev/media/demo/20260926/video.mp4"><img src="https://img.shields.io/badge/Demo-Video-191b19?logo=youtube&logoColor=white" alt="Demo video"></a>
+<a href="https://pub-238c8a4431a4476c8eb0f5bd97a3846e.r2.dev/media/demo/20261217/video.mp4"><img src="https://img.shields.io/badge/Demo-Video-191b19?logo=youtube&logoColor=white" alt="Demo video"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-3b82f6" alt="License"></a>
 
 <img src="assets/teaser.png" width="92%" alt="Soundwich turns one prompt and a timeline into a video with separate, editable audio stems">
@@ -24,7 +24,7 @@ each source sounds like and when it plays. The result can then be retimed, muted
 
 https://github.com/user-attachments/assets/abda9d46-dbcc-4728-9311-83ea6d1ce177
 
-<div align="center"><sub>Demo with sound (7:44) · <a href="https://pub-238c8a4431a4476c8eb0f5bd97a3846e.r2.dev/media/demo/20260926/video.mp4">full-length demo (10:48)</a> · more examples with per-stem playback on the <a href="https://soundwich.avdemo.workers.dev/">project page</a></sub></div>
+<div align="center"><sub>Demo with sound (7:44) · <a href="https://pub-238c8a4431a4476c8eb0f5bd97a3846e.r2.dev/media/demo/20261217/video.mp4">full-length demo (10:48)</a> · more examples with per-stem playback on the <a href="https://soundwich.avdemo.workers.dev/">project page</a></sub></div>
 
 ## Gallery
 
